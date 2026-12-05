@@ -3,3 +3,27 @@ footer .brand .light {
   background: transparent;
   color: #fff;
 }
+
+.enquiry-form .form-intro {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #5a677a;
+  font-size: 12px;
+}
+
+.enquiry-form label > span {
+  color: #a63232;
+}
+
+.enquiry-form [aria-invalid='true'] {
+  border-color: #b42318;
+  background: #fff5f4;
+}
+
+.enquiry-form .field-error {
+  grid-column: 1 / -1;
+  margin: -10px 0 0;
+  color: #b42318;
+  font-size: 12px;
+  font-weight: 600;
+}
