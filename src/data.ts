@@ -16,12 +16,14 @@ export const commonFaqs = [
 ]
 
 export const galleryImages = [
-  { src: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80', alt: 'Students collaborating around a table', label: 'Sample study environment' },
-  { src: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80', alt: 'Open notebook and study materials', label: 'Sample study environment' },
-  { src: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80', alt: 'Student working on a laptop', label: 'Sample learning image' },
-  { src: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80', alt: 'Teacher guiding a class', label: 'Sample learning image' },
-  { src: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', alt: 'Learners studying together', label: 'Sample study environment' },
-  { src: 'https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80', alt: 'Classroom learning setup', label: 'Sample classroom image' },
+  { src: '/gallery1.webp', alt: 'Bharath Academy learning environment', label: 'Bharath Academy' },
+  { src: '/gallery2.webp', alt: 'Bharath Academy student activity', label: 'Bharath Academy' },
+  { src: '/gallery3.webp', alt: 'Bharath Academy classroom moment', label: 'Bharath Academy' },
+  { src: '/gallery4.webp', alt: 'Bharath Academy academic activity', label: 'Bharath Academy' },
+  { src: '/gallery5.webp', alt: 'Bharath Academy students learning', label: 'Bharath Academy' },
+  { src: '/gallery6.webp', alt: 'Bharath Academy campus activity', label: 'Bharath Academy' },
+  { src: '/gallery7.webp', alt: 'Bharath Academy learning session', label: 'Bharath Academy' },
+  { src: '/gallery8.webp', alt: 'Bharath Academy student experience', label: 'Bharath Academy' },
 ]
 
 export const iconFor = (title: string) => title === 'Technology-supported learning' ? Atom : BookOpenCheck

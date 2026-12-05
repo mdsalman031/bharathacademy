@@ -1,0 +1,5 @@
+/* The footer brand label shares the `light` class name with the light CTA. */
+footer .brand .light {
+  background: transparent;
+  color: #fff;
+}
